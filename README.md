@@ -7,7 +7,7 @@
 [![ICPR 2026](https://img.shields.io/badge/ICPR-2026-4b44ce.svg)](https://www.icpr2026.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[Brian B. Moser](https://brian-moser.github.io/)<sup>1,2</sup> · Arundhati S. Shanbhag<sup>1,2</sup> · [Tobias C. Nauen](https://tobias.nauen-it.de)<sup>1,2</sup> · [Stanislav Frolov](https://stanifrolov.github.io/)<sup>2</sup> · [Federico Raue](https://scholar.google.de/citations?user=Jx9-sU0AAAAJ&hl=en)<sup>2</sup> · Joachim Folz<sup>2</sup> · [Andreas Dengel](https://agd.cs.uni-kl.de/)<sup>1,2</sup>
+[Brian B. Moser](https://brian-moser.github.io/)<sup>1,2</sup> · [Arundhati S. Shanbhag](https://scholar.google.com/citations?user=g3lGVfYAAAAJ&hl=en)<sup>1,2</sup> · [Tobias C. Nauen](https://tobias.nauen-it.de)<sup>1,2</sup> · [Stanislav Frolov](https://stanifrolov.github.io/)<sup>2</sup> · [Federico Raue](https://scholar.google.de/citations?user=Jx9-sU0AAAAJ&hl=en)<sup>2</sup> · [Joachim Folz](https://scholar.google.com/citations?user=-AP9KwMAAAAJ&hl=en)<sup>2</sup> · [Andreas Dengel](https://agd.cs.uni-kl.de/)<sup>1,2</sup>
 
 <sup>1</sup>University of Kaiserslautern-Landau (RPTU) · <sup>2</sup>German Research Center for Artificial Intelligence (DFKI)
 
