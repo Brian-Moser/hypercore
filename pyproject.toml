@@ -1,0 +1,38 @@
+[project]
+name = "hypercore"
+description = "HyperCore: Coreset Selection under Noise via Hypersphere Models (ICPR 2026)."
+readme = "README.md"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+]
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Brian B. Moser", email = "brian.moser@dfki.de" }]
+keywords = [
+    "coreset",
+    "coreset selection",
+    "data pruning",
+    "label noise",
+    "hypercore",
+]
+version = "1.0.0"
+dependencies = [
+  "numpy>=2.0.0,<3.0.0",
+  "torch>=2.0.0,<3.0.0",
+  "torchvision>=0.15.1,<1.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Brian-Moser/hypercore"
+Paper = "https://arxiv.org/abs/2509.21746"
+
+[build-system]
+requires = ["setuptools>=77.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["hypercore"]
