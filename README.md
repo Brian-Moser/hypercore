@@ -142,9 +142,13 @@ If you find this work useful, please cite:
 ```bibtex
 @inproceedings{moser2026hypercore,
   title     = {HyperCore: Coreset Selection under Noise via Hypersphere Models},
-  author    = {Moser, Brian B. and Shanbhag, Arundhati S. and Nauen, Tobias C. and Frolov, Stanislav and Raue, Federico and Folz, Joachim and Dengel, Andreas},
-  booktitle = {International Conference on Pattern Recognition (ICPR)},
-  year      = {2026}
+  author    = {Moser, Brian B. and Shanbhag, Arundhati S. and Nauen, Tobias and Frolov, Stanislav and Raue, Federico and Folz, Joachim and Dengel, Andreas},
+  booktitle = {Pattern Recognition -- ICPR 2026},
+  series    = {Lecture Notes in Computer Science},
+  publisher = {Springer},
+  pages     = {213--226},
+  year      = {2026},
+  doi       = {10.1007/978-3-032-31335-5_15}
 }
 ```
 
